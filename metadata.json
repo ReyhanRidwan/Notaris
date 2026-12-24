@@ -1,0 +1,6 @@
+{
+  "name": "Kantor Notaris & PPAT — Francine Adityani, SH, MCL (Cantab), MKn",
+  "description": "Informasi layanan kenotariatan, ke-PPAT-an, daftar dokumen umum, dan alamat Kantor Notaris & PPAT Francine Adityani, SH, MCL (Cantab), MKn di Pondok Pinang, Kebayoran Lama, Jakarta Selatan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
